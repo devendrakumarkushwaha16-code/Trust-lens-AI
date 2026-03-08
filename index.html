@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TrustLens AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="main">
+
+<h1 class="logo">TRUSTLENS AI</h1>
+
+<p class="tagline">
+Truth Detection System
+</p>
+
+<div class="upload-box">
+
+<p>Drop Image / Video Here</p>
+
+<input type="file" id="file">
+
+<button onclick="scanMedia()">SCAN MEDIA</button>
+
+</div>
+
+<div class="scanner">
+
+<div class="scan-line"></div>
+
+</div>
+
+<div class="result">
+
+<h2>Analysis Report</h2>
+
+<p>Fake Score : <span id="fakeScore">--</span></p>
+
+<p>Verdict : <span id="verdict">Waiting</span></p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
